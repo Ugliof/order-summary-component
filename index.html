@@ -1,37 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
   
   <title>Frontend Mentor | Order summary card</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
 
-  Order Summary
+  <!-- == CARD == -->
+  <main class="card">
 
-  You can now listen to millions of songs, audiobooks, and podcasts on any 
-  device anywhere you like!
+    <!-- == IMG / ILUSTRATION-HERO == -->
+    <figure>
+      <img src="images/illustration-hero.svg" alt="illustration-hero" class="hero">
+    </figure>
 
-  Annual Plan
-  $59.99/year
+    <!-- == SUMMARY == -->
+    <section class="summary">
 
-  Change
+      <article class="order">
 
-  Proceed to Payment
-  Cancel Order
+        <h1>Order Summary</h1>
+        
+        <p class="descricao">
+          You can now listen to millions of songs, audiobooks, and podcasts on any
+          device anywhere you like!
+        </p>
+
+      </article>
+      
+      <!-- == ARTICLE / PLAN == -->
+      <article class="plan">
+
+        <img src="images/icon-music.svg" alt="icon-music">
+
+        <!-- == PLAN-INFO == -->
+        <div class="plan-info">
+
+          <h2>Annual Plan</h2>
+          <p class="value">$59.99/year</p>
+
+        </div>
+
+        <!-- == LINK / CHANGE == -->
+        <nav class="link-change">
+          <a href="#">Change</a>
+        </nav>
+
+      </article>
+      
+      <!-- == FOOTER / BUTTONS == -->
+      <footer class="card-footer">
+        <button class="payment">Proceed to Payment</button>
+        <button class="btn-cancel">Cancel Order</button>
+      </footer>
+
+    </section>
+
+  </main>
   
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
+  
 </body>
 </html>

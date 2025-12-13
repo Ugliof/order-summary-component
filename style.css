@@ -1,0 +1,195 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* == COLORS / FONT == */
+
+:root {
+
+/* Primary */
+
+--Blue-body: hsl(225, 100%, 94%);
+--Blue-payment: hsl(245, 75%, 52%);
+
+/* Neutral */
+
+--Blue-plan: hsl(225, 100%, 98%);
+--Gray-600: hsl(224, 23%, 55%);
+--Blue-950: hsl(223, 47%, 23%);
+
+/* Font-family*/
+
+--font-family: "Red Hat Display", sans-serif;
+}
+
+/* == BODY == */
+
+body {
+    font-family: var(--font-family);
+    background: url(images/pattern-background-desktop.svg) no-repeat top center;
+    background-color: var(--Blue-body);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* == CARD == */
+
+.card {
+    background-color: white;
+    width: 370px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 2px rgba(0, 0, 0, 0.185);
+}
+
+/* == IMAGEM / ILLUSTRATION-HERO == */
+
+.hero {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0px 0px;
+}
+
+/* == SUMMARY == */
+
+.summary {
+    padding: 1.5rem;
+}
+
+/* == SUMMARY / H1 ==  */
+
+.summary h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.7rem;
+}
+
+/* == SUMMARRY / P (DESCRIÇÃO) */
+
+.descricao {
+    font-size: 0.9rem;
+    font-weight: 700;
+    opacity: 0.7;
+    margin-bottom: 0.7rem;
+}
+
+/* == ARTICLE / PLAN == */
+
+.plan {
+    background-color: var(--Blue-plan);
+    padding: 1rem;
+    margin-bottom: 0.9rem;
+    border-radius: 10px;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* == PLAN-INFO == */
+
+.plan-info {
+    text-align: left;
+    margin-right: auto;
+}
+
+/* == PLAN-INFO / SUBTITULO H2 == */
+
+.plan-info h2 {
+    font-size: 0.9rem;
+    font-weight: 900;
+    opacity: 0.9;
+    margin-bottom: 0.2rem;
+}
+
+/* == PLAN-INFO / P (VALUE) */
+
+.plan-info .value {
+    font-size: 0.9rem;
+    font-weight: 700;
+    opacity: 0.7;
+}
+
+/* == LINK / CHANGE == */
+
+.link-change {
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+/* == LINK / CHANGE / HOVER == */
+
+a:hover {
+    text-decoration: none;
+}
+
+/* == FOOTER == */
+
+.card-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* == BUTTON / PAYMENT == */
+
+button.payment {
+    background: var(--Blue-payment); color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.342);
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 1px 7px 18px 1px hsla(223, 47%, 23%, 0.404);
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+/* == BUTTON / BTN-CANCEL == */
+
+button.btn-cancel {
+    font-size: 0.9rem;
+    font-weight: 600;
+    opacity: 0.7;
+    border: none;
+    cursor: pointer;
+}
+
+/* == PAYMENT / HOVER == */
+
+button.payment:hover {
+    background-color: hsl(261, 75%, 52%);
+}
+
+/* == BTN-CANCEL / HOVER == */
+
+button.btn-cancel:hover {
+    opacity: 0.8;
+}
+
+/* == MEDIA QUERY / MOBILE == */
+
+@media (max-width: 375px) {
+    body {
+        background: url(images/pattern-background-mobile.svg) no-repeat top center;
+        background-color: var(--Blue-body);
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
